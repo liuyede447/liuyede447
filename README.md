@@ -1,59 +1,66 @@
 <h1 align="center">Hi, I'm Liu YeDe</h1>
 
 <p align="center">
-  做能跑起来、能复现、能直接交付的东西：AI 视频流水线、小目标检测研究、本地优先的桌面工具。<br>
-  I build things that run end to end: AI video pipelines, small-object detection research, and local-first desktop tools.
+  做能跑起来、能复现、能直接交付的东西：桌面工具、AI 视频流水线、小目标检测研究、Web 与移动端应用。<br>
+  I build things that run end to end: desktop tools, AI video pipelines, small-object detection research, web and mobile apps.
 </p>
 
 <p align="center">
-  <a href="https://github.com/liuyede447/flowreel"><img src="https://img.shields.io/badge/featured-flowreel-ff6b6b?style=flat-square" alt="flowreel"></a>
+  <a href="https://viscore.top"><img src="https://img.shields.io/badge/site-viscore.top-111?style=flat-square" alt="viscore.top"></a>
   <img src="https://img.shields.io/badge/research-UAV%20tiny--object%20detection-4c8bf5?style=flat-square" alt="research">
   <img src="https://img.shields.io/badge/lang-%E4%B8%AD%E6%96%87%20%7C%20English-555?style=flat-square" alt="languages">
 </p>
 
 ---
 
-## Featured: flowreel
-
-**[flowreel](https://github.com/liuyede447/flowreel)** 是一套由 Agent 驱动的 AI 视频工作流。一句话描述主题，它会依次完成作曲、关键帧、图生视频、Remotion 渲染、自动质检，最后发布到抖音。批量生成支持断点续跑和单镜重做，角色参考图跨集共享。
-
-An agent-driven video pipeline on Google Flow and Flow Music: one prompt in, a QA-checked episode out, with resume, single-shot redo and character consistency built in.
+## Tech stack
 
 <table>
   <tr>
-    <td align="center" width="50%">
-      <a href="https://github.com/liuyede447/flowreel"><img src="https://raw.githubusercontent.com/liuyede447/flowreel/main/docs/assets/showcase/a_z.gif" alt="A-Z episode" width="100%"></a>
-      <br><sub>A–Z 字母歌</sub>
-    </td>
-    <td align="center" width="50%">
-      <a href="https://github.com/liuyede447/flowreel"><img src="https://raw.githubusercontent.com/liuyede447/flowreel/main/docs/assets/showcase/fruit.gif" alt="Fruit episode" width="100%"></a>
-      <br><sub>认识水果 · Juicy Fruit</sub>
-    </td>
+    <td width="150"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=python,rust,ts,js,kotlin,cs,html,css&perline=8" alt="Python, Rust, TypeScript, JavaScript, Kotlin, C#, HTML, CSS"></td>
+  </tr>
+  <tr>
+    <td><b>AI / ML</b></td>
+    <td><img src="https://skillicons.dev/icons?i=pytorch,sklearn&perline=8" alt="PyTorch, scikit-learn"></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,astro,threejs,vue,nodejs&perline=8" alt="React, Astro, Three.js, Vue, Node.js"></td>
+  </tr>
+  <tr>
+    <td><b>Desktop / Mobile</b></td>
+    <td><img src="https://skillicons.dev/icons?i=tauri,androidstudio,sqlite,powershell&perline=8" alt="Tauri, Android, SQLite, PowerShell"></td>
+  </tr>
+  <tr>
+    <td><b>Deploy / Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare,vercel&perline=8" alt="Git, GitHub, GitHub Actions, Cloudflare, Vercel"></td>
   </tr>
 </table>
 
+| 方向 | 常用工具 |
+| --- | --- |
+| 计算机视觉 | Ultralytics YOLO、ONNX、TensorRT FP16、Jetson 边缘部署、AI-TOD-v2 / VisDrone / UAVDT |
+| AI 视频 / 音频 | Google Flow (Veo, Nano Banana)、Flow Music (Lyria)、Remotion、FFmpeg、Whisper、librosa |
+| 机器学习 | XGBoost、scikit-learn、可复现实验与 Zenodo 存档 |
+| 桌面应用 | Rust + egui、Tauri、SQLite 事务日志、PowerShell 自动化 |
+| Web | Astro、React Three Fiber、Vercel Functions、Cloudflare Pages、Playwright |
+| 移动端 | Kotlin、Android (Gradle KTS) |
+
 ## Projects
 
-| Project | What it is |
-| --- | --- |
-| [**flowreel**](https://github.com/liuyede447/flowreel) | 一句话从作曲到发布的 AI 视频工作流：断点续跑、单镜重做、角色一致、自动质检、16 种音乐风格 |
-| [**QPC-YOLO26**](https://github.com/liuyede447/QPC-YOLO26) | 无人机小目标检测：质量感知定位加权 + 后处理校准，含 ONNX/TensorRT 导出与 Jetson 实测 |
-| [**O2O_identity_audit**](https://github.com/liuyede447/O2O_identity_audit) | 航拍小目标检测的标签分配稳定性审计，CPU 即可复现论文表格（Zenodo 存档） |
-| [**OrbitFiles**](https://github.com/liuyede447/aPP) | 本地优先的文件整理桌面应用（Tauri + Rust）：先预览、后执行、随时撤销 |
-| [**2026fwwbA14**](https://github.com/liuyede447/2026fwwbA14) | 基于校园过程性行为数据的学业风险预警系统，XGBoost 融合模型 AUC 0.93 |
-
-## Tech stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,pytorch,rust,tauri,ts,react,sqlite,git,powershell&perline=9" alt="tech stack">
-</p>
-
-- **AI 视频 / 音频**：Google Flow (Veo, Nano Banana)、Flow Music (Lyria)、Remotion、FFmpeg、Whisper
-- **计算机视觉**：Ultralytics YOLO、ONNX、TensorRT、Jetson
-- **桌面与工具**：Tauri、Rust、SQLite、PowerShell 自动化
+| Project | Stack | What it is |
+| --- | --- | --- |
+| **Gatekeeper 守门人** <sub>(private)</sub> | Rust · egui · PowerShell | Windows 桌面工具：管理 Claude、Gemini / Antigravity 和下载三条互不干扰的网络通道，含 14 项环境检查与断线保护，单个 exe 约 8 MB |
+| [**OrbitFiles**](https://github.com/liuyede447/aPP) | Rust · Tauri · SQLite | 本地优先的文件整理桌面应用：先预览、后执行、随时撤销，带事务日志与崩溃恢复 |
+| [**flowreel**](https://github.com/liuyede447/flowreel) | Python · Remotion · FFmpeg | AI 视频工作流：作曲、关键帧、图生视频、渲染、自动质检到发布抖音，支持断点续跑与单镜重做 |
+| [**QPC-YOLO26**](https://github.com/liuyede447/QPC-YOLO26) | PyTorch · YOLO · TensorRT | 无人机小目标检测：质量感知定位加权 + 后处理校准，含 Jetson 延迟与功耗实测 |
+| [**O2O_identity_audit**](https://github.com/liuyede447/O2O_identity_audit) | Python | 航拍小目标检测的标签分配稳定性审计，CPU 即可复现论文表格（Zenodo 存档） |
+| [**2026fwwbA14**](https://github.com/liuyede447/2026fwwbA14) | Python · XGBoost | 基于校园过程性行为数据的学业风险预警系统，融合模型 AUC 0.93 |
+| [**VISCORE**](https://viscore.top) | Astro · React Three Fiber | 个人网站：项目复盘与研究记录，首页有可交互的 3D 人物 |
+| **biyibi** <sub>(private)</sub> | Kotlin · Android | 商品比价 App |
 
 ## Find me
 
-- GitHub Issues on any repo above are the fastest way to reach me.
-- 抖音：flowreel 制作的儿童动画（A–Z 字母歌、认识水果）已在抖音发布。
-
+- 个人网站：[viscore.top](https://viscore.top)
+- 在上面任一公开仓库开 Issue 是最快的联系方式。
