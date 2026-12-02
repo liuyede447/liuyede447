@@ -43,7 +43,7 @@
 | 计算机视觉 | Ultralytics YOLO、ONNX、TensorRT FP16、Jetson 边缘部署、AI-TOD-v2 / VisDrone / UAVDT |
 | AI 视频 / 音频 | Google Flow (Veo, Nano Banana)、Flow Music (Lyria)、Remotion、FFmpeg、Whisper、librosa |
 | 机器学习 | XGBoost、scikit-learn、可复现实验与 Zenodo 存档 |
-| 桌面应用 | Rust + egui、Tauri、SQLite 事务日志、PowerShell 自动化 |
+| 桌面应用 | Rust + egui、Tauri、C# WinForms + Win32、SQLite 事务日志、PowerShell 自动化 |
 | Web | Astro、React Three Fiber、Vercel Functions、Cloudflare Pages、Playwright |
 | 移动端 | Kotlin、Android (Gradle KTS) |
 
@@ -52,6 +52,7 @@
 | Project | Stack | What it is |
 | --- | --- | --- |
 | [**Gatekeeper 守门人**](https://github.com/liuyede447/Gatekeeper) | Rust · egui · PowerShell | Windows 桌面工具：管理 Claude、Gemini / Antigravity 和下载三条互不干扰的网络通道，含 14 项环境检查与断线保护，单个 exe 约 8 MB |
+| [**DeskDock**](https://github.com/liuyede447/DeskDock) | C# · WinForms · Win32 | Windows 底部程序坞 + 启动台：隐藏系统任务栏，窗口预览、拼音搜索、状态区、桌面时钟，单文件无依赖 |
 | [**OrbitFiles**](https://github.com/liuyede447/aPP) | Rust · Tauri · SQLite | 本地优先的文件整理桌面应用：先预览、后执行、随时撤销，带事务日志与崩溃恢复 |
 | [**flowreel**](https://github.com/liuyede447/flowreel) | Python · Remotion · FFmpeg | AI 视频工作流：作曲、关键帧、图生视频、渲染、自动质检到发布抖音，支持断点续跑与单镜重做 |
 | [**QPC-YOLO26**](https://github.com/liuyede447/QPC-YOLO26) | PyTorch · YOLO · TensorRT | 无人机小目标检测：质量感知定位加权 + 后处理校准，含 Jetson 延迟与功耗实测 |
