@@ -51,7 +51,7 @@
 
 | Project | Stack | What it is |
 | --- | --- | --- |
-| **Gatekeeper 守门人** <sub>(private)</sub> | Rust · egui · PowerShell | Windows 桌面工具：管理 Claude、Gemini / Antigravity 和下载三条互不干扰的网络通道，含 14 项环境检查与断线保护，单个 exe 约 8 MB |
+| [**Gatekeeper 守门人**](https://github.com/liuyede447/Gatekeeper) | Rust · egui · PowerShell | Windows 桌面工具：管理 Claude、Gemini / Antigravity 和下载三条互不干扰的网络通道，含 14 项环境检查与断线保护，单个 exe 约 8 MB |
 | [**OrbitFiles**](https://github.com/liuyede447/aPP) | Rust · Tauri · SQLite | 本地优先的文件整理桌面应用：先预览、后执行、随时撤销，带事务日志与崩溃恢复 |
 | [**flowreel**](https://github.com/liuyede447/flowreel) | Python · Remotion · FFmpeg | AI 视频工作流：作曲、关键帧、图生视频、渲染、自动质检到发布抖音，支持断点续跑与单镜重做 |
 | [**QPC-YOLO26**](https://github.com/liuyede447/QPC-YOLO26) | PyTorch · YOLO · TensorRT | 无人机小目标检测：质量感知定位加权 + 后处理校准，含 Jetson 延迟与功耗实测 |
